@@ -7,7 +7,7 @@ This page is still WIP
 | Ver<br>sion | Description | Parameters<br>and types | Returns |
 | ------- | --------------- | -------------------- | ------- |
 | 9 | GW2API.Authenticate<br><sub> Sets the security token for this API session</sub> | <sub>aAuthString: String; // The API auth string</sub> | <sub>string // Returns an error or string of permissions</sub> |
-| 9 | GW2API.SetTimeout<br><sub></sub> | <sub>aSeconds: Smallint; // Number of seconds</sub> | <sub></sub> |
+| 9 | GW2API.SetTimeout<br><sub> Sets the read/write timeout for the websocket</sub> | <sub>aSeconds: Smallint; // Number of seconds</sub> | <sub></sub> |
 | 9 | Misc.GetBuild<br><sub></sub> | <sub>aWebHandler: TWebHandler; // The API webhandler object</sub> | <sub>TGW2Version // Returns the GW2 build number</sub> |
 | 12 | Misc.GetColorIDs<br><sub></sub> | <sub>aWebHandler: TWebHandler; // The API webhandler object</sub> | <sub>TIntegerArray // Returns an array of color IDs</sub> |
 | 12 | Misc.GetColors<br><sub></sub> | <sub>aWebHandler: TWebHandler; // The API webhandler object <br> aParams: array of TUrlParam; // The parameters (ids and lang)</sub> | <sub>TGW2ColorArray // Returns an array of color objects</sub> |
