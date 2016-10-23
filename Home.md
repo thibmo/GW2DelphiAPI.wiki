@@ -6,9 +6,22 @@ This page is still WIP
 
 | Ver<br>sion | Description | Parameters<br>and types | Returns |
 | ------- | --------------- | -------------------- | ------- |
-| 37 | Account.GetAccount<br><sub></sub> | <sub>aWebHandler: TWebHandler; // The API webhandler object <br> aState: ; // The API state object <br> TStateHoler: ;</sub> | <sub>TGW2Account // Returns the account info</sub> |
-| 41 | Account.GetAchievements<br><sub></sub> | <sub>aWebHandler: TWebHandler; // The API webhandler object <br> aState: ; // The API state object <br> TStateHoler: ;</sub> | <sub>TGW2AccountAchievementArray // Returns an array of account achievements</sub> |
-| 42 | Account.GetBank<br><sub></sub> | <sub>aWebHandler: TWebHandler; // The API webhandler object <br> aState: ; // The API state object <br> TStateHoler: ;</sub> | <sub>TGW2AccountBankItemArray // Returns an array of account bank items</sub> |
+| 37 | Account.GetAccount<br><sub></sub> | <sub>aWebHandler: TWebHandler; // The API webhandler object <br> aState: TStateHoler; // The API state object</sub> | <sub>TGW2Account // Returns the account info</sub> |
+| 41 | Account.GetAchievements<br><sub></sub> | <sub>aWebHandler: TWebHandler; // The API webhandler object <br> aState: TStateHoler; // The API state object</sub> | <sub>TGW2AccountAchievementArray // Returns an array of account achievements</sub> |
+| 42 | Account.GetBank<br><sub></sub> | <sub>aWebHandler: TWebHandler; // The API webhandler object <br> aState: TStateHoler; // The API state object</sub> | <sub>TGW2AccountBankItemArray // Returns an array of account bank items</sub> |
+| 44 | Account.GetDyes<br><sub></sub> | <sub>aWebHandler: TWebHandler; // The API webhandler object <br> aState: TStateHoler; // The API state object</sub> | <sub>TIntegerArray // Returns an array dye IDs</sub> |
+| 45 | Account.GetFinishers<br><sub></sub> | <sub>aWebHandler: TWebHandler; // The API webhandler object <br> aState: TStateHoler; // The API state object</sub> | <sub>TGW2AccountFinisherArray // Returns an array of finishers</sub> |
+| 46 | Account.GetInventory<br><sub></sub> | <sub>aWebHandler: TWebHandler; // The API webhandler object <br> aState: TStateHoler; // The API state object</sub> | <sub>TGW2AccountInventoryItemArray // Returns an array of Inventory items</sub> |
+| 49 | Account.GetMasteries<br><sub></sub> | <sub>aWebHandler: TWebHandler; // The API webhandler object <br> aState: TStateHoler; // The API state object</sub> | <sub>TGW2AccountMasteryArray // Returns an array of masteries</sub> |
+| 48 | Account.GetMaterials<br><sub></sub> | <sub>aWebHandler: TWebHandler; // The API webhandler object <br> aState: TStateHoler; // The API state object</sub> | <sub>TGW2AccountMaterialArray // Returns an array of materials</sub> |
+| 50 | Account.GetMinis<br><sub></sub> | <sub>aWebHandler: TWebHandler; // The API webhandler object <br> aState: TStateHoler; // The API state object</sub> | <sub>TIntegerArray // Returns an array mini IDs</sub> |
+| 51 | Account.GetOutfits<br><sub></sub> | <sub>aWebHandler: TWebHandler; // The API webhandler object <br> aState: TStateHoler; // The API state object</sub> | <sub>TIntegerArray // Returns an array mini IDs</sub> |
+| 52 | Account.GetRecipes<br><sub></sub> | <sub>aWebHandler: TWebHandler; // The API webhandler object <br> aState: TStateHoler; // The API state object</sub> | <sub>TIntegerArray // Returns an array recipe IDs</sub> |
+| 53 | Account.GetSkins<br><sub></sub> | <sub>aWebHandler: TWebHandler; // The API webhandler object <br> aState: TStateHoler; // The API state object</sub> | <sub>TIntegerArray // Returns an array skin IDs</sub> |
+| 54 | Account.GetTitles<br><sub></sub> | <sub>aWebHandler: TWebHandler; // The API webhandler object <br> aState: TStateHoler; // The API state object</sub> | <sub>TIntegerArray // Returns an array skin IDs</sub> |
+| 55 | Account.GetWallet<br><sub></sub> | <sub>aWebHandler: TWebHandler; // The API webhandler object <br> aState: TStateHoler; // The API state object</sub> | <sub>TGW2AccountWalletItemArray // Returns an array of wallet items</sub> |
+| 56 | Achievements.GetAchievementIDs<br><sub></sub> | <sub>aWebHandler: TWebHandler; // The API webhandler object</sub> | <sub>TIntegerArray // Returns an array achievement IDs</sub> |
+| 56 | Achievements.GetAchievements<br><sub></sub> | <sub>aWebHandler: TWebHandler; // The API webhandler object <br> aParams: array of TUrlParam; // The parameters (ids and lang)</sub> | <sub>TGW2AchievementArray // Returns an array of achievements</sub> |
 | 9 | GW2API.Authenticate<br><sub> Sets the security token for this API session</sub> | <sub>aAuthString: String; // The API auth string</sub> | <sub>string // Returns an error or string of permissions</sub> |
 | 9 | GW2API.SetTimeout<br><sub> Sets the read/write timeout for the websocket</sub> | <sub>aSeconds: Smallint; // Number of seconds</sub> | <sub></sub> |
 | 9 | Misc.GetBuild<br><sub></sub> | <sub>aWebHandler: TWebHandler; // The API webhandler object</sub> | <sub>TGW2Version // Returns the GW2 build number</sub> |
